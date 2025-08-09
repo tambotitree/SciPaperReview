@@ -9,3 +9,4 @@ pip install eqnlint
 bash scripts/run_audits.sh
 make
 open paper.pdf
+# SciPaperReview
