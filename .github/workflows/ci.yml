@@ -1,0 +1,54 @@
+name: SciPaperReview CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+
+jobs:
+  audit-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install eqnlint
+        run: |
+          python -m pip install --upgrade pip
+          pip install eqnlint
+
+      - name: Run audits
+        run: |
+          bash scripts/run_audits.sh
+        env:
+          # optional: tighten or relax verbosity
+          EQNLINT_OPTS: "-v"
+
+      - name: Install TeX (tinytex)
+        uses: r-lib/actions/setup-tinytex@v2
+        with:
+          extra-packages: >-
+            amsfonts
+            amsmath
+            amssymb
+            graphics
+            hyperref
+            revtex
+
+      - name: Build PDF
+        run: |
+          sudo apt-get update && sudo apt-get install -y latexmk
+          make
+          ls -lh paper.pdf
+
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-artifacts
+          path: |
+            paper.pdf
+            eqnlint.log

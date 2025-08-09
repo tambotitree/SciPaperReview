@@ -1,0 +1,7 @@
+# LaTeX
+*.aux *.bbl *.blg *.brf *.log *.out *.toc *.lof *.lot *.fls *.fdb_latexmk
+*.synctex.gz *.synctex(busy) *.run.xml *.bcf *.nav *.snm *.vrb
+# PDFs
+*.pdf
+# Python / build
+__pycache__/ *.pyc .env .venv/ dist/ build/ *.egg-info/

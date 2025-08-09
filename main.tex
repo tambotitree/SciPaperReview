@@ -1,0 +1,36 @@
+\documentclass[aps,prl,reprint,superscriptaddress,onecolumn,nofootinbib]{revtex4-2}
+
+\usepackage{amsmath,amssymb,graphicx,bm,hyperref}
+\hypersetup{colorlinks=true, linkcolor=blue, citecolor=blue, urlcolor=blue}
+
+\begin{document}
+
+\title{Automated Symbolic and Dimensional Auditing of Theoretical Physics Manuscripts with LLM-Augmented Tools}
+
+\author{Your Name}
+\affiliation{Your Affiliation}
+
+\date{\today}
+
+\begin{abstract}
+We present a lightweight pipeline that audits LaTeX manuscripts for unit consistency, dimensional coherence, symbol opacity, citation presence, and prose clarity using the open-source \texttt{eqnlint} toolchain. We demonstrate seamless CI integration and reproducible checks suitable for preprint and journal workflows.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+Brief motivation for automated manuscript auditing.
+
+\section{Methods}
+Describe the audit suite and how it’s run (locally and in CI).
+
+\section{Results}
+Example outputs (units, dimensions, citations, context, opacity, prose).
+
+\section{Discussion}
+Limitations, future work.
+
+\bibliographystyle{apsrev4-2}
+\bibliography{references}
+
+\end{document}
