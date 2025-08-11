@@ -10,3 +10,6 @@ bash scripts/run_audits.sh
 make
 open paper.pdf
 # SciPaperReview
+
+![Build PDF](https://github.com/tambotitree/SciPaperReview/actions/workflows/latex.yml/badge.svg)
+![eqnlint](https://github.com/tambotitree/SciPaperReview/actions/workflows/eqnlint.yml/badge.svg)

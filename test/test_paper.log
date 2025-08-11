@@ -1,0 +1,34 @@
+=== Template Audit ===
+
+--- Equation 1 ---
+\[
+ E = m^{c3}
+\]
+❌ INCONSISTENT: The equation \( E = m^{c3} \) is dimensionally invalid as it implies a non-standard relationship between energy (E) and mass (m) raised to a power, which does not conform to established physical laws. Additionally, the context suggests a lack of clarity on the units involved, making it impossible to verify consistency.
+
+--- Equation 2 ---
+$c$
+❌ INCONSISTENT: The equation suggests using \(c^3\) (speed of light cubed), which has units of \(m^3/s^3\). This is not dimensionally consistent with mass-energy equivalence, which requires \(c\) (speed of light) in \(m/s\).
+
+--- Equation 3 ---
+$c^3$
+❌ INCONSISTENT: The expression $c^3$ (where $c$ is the speed of light in m/s) has units of m³/s³, which does not correspond to a standard physical quantity.
+
+--- Equation 4 ---
+\begin{equation}
+\label{eq:outrageous}
+ \nabla \cdot \vec{\mathcal{E}} = \frac{\partial^2}{\partial t^2} \left( \frac{\hbar\Phi}{\alpha^2 G_{\mathrm{shrimp}}} \right)
+\end{equation}
+❌ INCONSISTENT: The term \( G_{\mathrm{shrimp}} \) is non-standard and its units are unclear. Additionally, \(\hbar\) (J·s) and \(\Phi\) need clarification on their units to ensure consistency.
+
+--- Equation 5 ---
+$\Phi$
+❌ INCONSISTENT: The gravitational constant expressed in "kilograms of shrimp per square parsec" is non-standard and not compatible with SI units.
+
+--- Equation 6 ---
+$\alpha$
+❌ INCONSISTENT: The gravitational constant expressed in "kilograms of shrimp per square parsec" is non-standard and not an SI unit.
+
+--- Equation 7 ---
+$G_{\mathrm{shrimp}}$
+❌ INCONSISTENT: The unit "kilograms of shrimp" is non-standard and not an SI unit, and "square parsec" is a non-SI unit of area.

@@ -1,15 +1,17 @@
-PDF=paper
-LATEX=pdflatex
-BIB=bibtex
+PDF = paper
+LATEXMK = latexmk
 
 all: $(PDF).pdf
 
-$(PDF).pdf: main.tex references.bib
-	latexmk -pdf -interaction=nonstopmode -halt-on-error main.tex
-	mv main.pdf $(PDF).pdf
+$(PDF).pdf: clean-ascii main.tex references.bib
+	$(LATEXMK) -pdf -interaction=nonstopmode -halt-on-error main.tex
+	mv -f main.pdf $(PDF).pdf
+
+clean-ascii:
+	@./clean_ascii.sh
 
 clean:
-	latexmk -C
+	$(LATEXMK) -C
 	rm -f $(PDF).pdf
 
-.PHONY: all clean
+.PHONY: all clean clean-ascii
